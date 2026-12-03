@@ -295,8 +295,8 @@
     "message_sha256": "73a3a76cde52731e6773a8ecf44de0067c8b43032b8f2f35fc569835b2159019"
   },
   "email:error:2026-12-03": {
-    "status": "reserved",
-    "owner": "47109722775:1",
-    "at": "2026-12-03T20:52:57+08:00"
+    "status": "submitted",
+    "at": "2026-12-03T20:53:02+08:00",
+    "message_sha256": "73a3a76cde52731e6773a8ecf44de0067c8b43032b8f2f35fc569835b2159019"
   }
 }
