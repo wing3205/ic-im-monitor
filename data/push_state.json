@@ -303,5 +303,10 @@
     "status": "submitted",
     "at": "2026-12-04T16:41:35+08:00",
     "message_sha256": "4400f571f2623e1a08de24289ab99eb88bb27d7b22140f01c1c333257f87ebac"
+  },
+  "email:error:2026-12-04": {
+    "status": "reserved",
+    "owner": "47299627333:1",
+    "at": "2026-12-04T16:41:44+08:00"
   }
 }
