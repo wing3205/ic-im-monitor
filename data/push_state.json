@@ -310,8 +310,8 @@
     "message_sha256": "4400f571f2623e1a08de24289ab99eb88bb27d7b22140f01c1c333257f87ebac"
   },
   "2026-12-04": {
-    "status": "reserved",
-    "owner": "47408072179:1",
-    "at": "2026-12-05T03:26:37+08:00"
+    "status": "submitted",
+    "at": "2026-12-05T03:26:41+08:00",
+    "message_sha256": "fc8f8ef68e5646db770f9d7d28e8236e4c94526bd70c4a0b09f69e177b4f4cc6"
   }
 }
