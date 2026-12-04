@@ -300,8 +300,8 @@
     "message_sha256": "73a3a76cde52731e6773a8ecf44de0067c8b43032b8f2f35fc569835b2159019"
   },
   "error:2026-12-04": {
-    "status": "reserved",
-    "owner": "47299627333:1",
-    "at": "2026-12-04T16:41:27+08:00"
+    "status": "submitted",
+    "at": "2026-12-04T16:41:35+08:00",
+    "message_sha256": "4400f571f2623e1a08de24289ab99eb88bb27d7b22140f01c1c333257f87ebac"
   }
 }
