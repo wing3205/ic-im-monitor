@@ -343,5 +343,10 @@
     "status": "submitted",
     "at": "2026-12-10T09:06:31+08:00",
     "message_sha256": "3730d247ffec40a9b2425ff57175f4b8ac771d917edbd07c8a76e52cc963f9ea"
+  },
+  "email:2026-12-09": {
+    "status": "reserved",
+    "owner": "48445378271:1",
+    "at": "2026-12-10T09:06:42+08:00"
   }
 }
