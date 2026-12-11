@@ -355,8 +355,8 @@
     "message_sha256": "d4e0a6dcfc7ae424075696f91ea39da44dc714bf69dc56459feb1409d001d5f1"
   },
   "email:2026-12-10": {
-    "status": "reserved",
-    "owner": "48708559629:1",
-    "at": "2026-12-11T11:51:00+08:00"
+    "status": "submitted",
+    "at": "2026-12-11T11:51:05+08:00",
+    "message_sha256": "d4e0a6dcfc7ae424075696f91ea39da44dc714bf69dc56459feb1409d001d5f1"
   }
 }
