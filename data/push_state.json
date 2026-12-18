@@ -410,8 +410,8 @@
     "message_sha256": "9e0b17539c889ab6045cba849e731ded5bef4a8c046750c9d7003a91fb4517e9"
   },
   "error:2026-12-19": {
-    "status": "reserved",
-    "owner": "50338347305:1",
-    "at": "2026-12-19T00:30:18+08:00"
+    "status": "submitted",
+    "at": "2026-12-19T00:30:21+08:00",
+    "message_sha256": "e7a1f8ac7eaf94e17d2555df7f619026cd3d45e6df796c87b6b90f8576845279"
   }
 }
