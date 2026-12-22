@@ -433,5 +433,10 @@
     "status": "submitted",
     "at": "2026-12-23T01:41:11+08:00",
     "message_sha256": "691d5ce5cee293d96328f2c7face054fdf1f51f9245d7f5b86cb84a095df5ef1"
+  },
+  "email:2026-12-22": {
+    "status": "reserved",
+    "owner": "51125644519:1",
+    "at": "2026-12-23T01:41:26+08:00"
   }
 }
