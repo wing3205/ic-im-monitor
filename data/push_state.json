@@ -450,8 +450,8 @@
     "message_sha256": "5157446f4acd5cb5a902c43be438009f4d99e394aa5a3e3b45735b62b970b09c"
   },
   "2026-12-24": {
-    "status": "reserved",
-    "owner": "51634099894:1",
-    "at": "2026-12-25T01:27:05+08:00"
+    "status": "submitted",
+    "at": "2026-12-25T01:27:08+08:00",
+    "message_sha256": "b3be8b6b17bf8239f5cbce033f87604f33dd1b65414a081d754843dc89210605"
   }
 }
