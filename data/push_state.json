@@ -460,8 +460,8 @@
     "message_sha256": "b3be8b6b17bf8239f5cbce033f87604f33dd1b65414a081d754843dc89210605"
   },
   "2026-12-25": {
-    "status": "reserved",
-    "owner": "51821212587:1",
-    "at": "2026-12-26T01:24:01+08:00"
+    "status": "submitted",
+    "at": "2026-12-26T01:24:05+08:00",
+    "message_sha256": "8d420191baeb79937fd73dc7a892473391ed933f451a2d3cf1ff74f4e11f9bcf"
   }
 }
