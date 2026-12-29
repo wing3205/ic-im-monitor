@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-29",
+  "quotes": [
+    {
+      "symbol": "IC2701",
+      "close": 6293.0,
+      "volume": 30113.0,
+      "oi": 61852.0,
+      "settlement": 6280.0,
+      "source_url": "http://www.cffex.com.cn/sj/hqsj/rtj/202612/29/index.xml",
+      "source_sha256": "f309e38effd863bcab911bd697dcaba368b3e59385f3e762b18a8c371411145b",
+      "fetched_at": "2026-12-30T02:17:39+08:00"
+    },
+    {
+      "symbol": "IC2702",
+      "close": 6238.6,
+      "volume": 2973.0,
+      "oi": 4416.0,
+      "settlement": 6229.0,
+      "source_url": "http://www.cffex.com.cn/sj/hqsj/rtj/202612/29/index.xml",
+      "source_sha256": "f309e38effd863bcab911bd697dcaba368b3e59385f3e762b18a8c371411145b",
+      "fetched_at": "2026-12-30T02:17:39+08:00"
+    },
+    {
+      "symbol": "IC2703",
+      "close": 6192.4,
+      "volume": 84281.0,
+      "oi": 152549.0,
+      "settlement": 6176.8,
+      "source_url": "http://www.cffex.com.cn/sj/hqsj/rtj/202612/29/index.xml",
+      "source_sha256": "f309e38effd863bcab911bd697dcaba368b3e59385f3e762b18a8c371411145b",
+      "fetched_at": "2026-12-30T02:17:39+08:00"
+    },
+    {
+      "symbol": "IC2706",
+      "close": 6024.8,
+      "volume": 12870.0,
+      "oi": 58553.0,
+      "settlement": 6009.2,
+      "source_url": "http://www.cffex.com.cn/sj/hqsj/rtj/202612/29/index.xml",
+      "source_sha256": "f309e38effd863bcab911bd697dcaba368b3e59385f3e762b18a8c371411145b",
+      "fetched_at": "2026-12-30T02:17:39+08:00"
+    },
+    {
+      "symbol": "IM2701",
+      "close": 5918.2,
+      "volume": 61420.0,
+      "oi": 114597.0,
+      "settlement": 5899.0,
+      "source_url": "http://www.cffex.com.cn/sj/hqsj/rtj/202612/29/index.xml",
+      "source_sha256": "f309e38effd863bcab911bd697dcaba368b3e59385f3e762b18a8c371411145b",
+      "fetched_at": "2026-12-30T02:17:39+08:00"
+    },
+    {
+      "symbol": "IM2702",
+      "close": 5868.0,
+      "volume": 5707.0,
+      "oi": 8300.0,
+      "settlement": 5851.8,
+      "source_url": "http://www.cffex.com.cn/sj/hqsj/rtj/202612/29/index.xml",
+      "source_sha256": "f309e38effd863bcab911bd697dcaba368b3e59385f3e762b18a8c371411145b",
+      "fetched_at": "2026-12-30T02:17:39+08:00"
+    },
+    {
+      "symbol": "IM2703",
+      "close": 5825.6,
+      "volume": 191187.0,
+      "oi": 260855.0,
+      "settlement": 5803.2,
+      "source_url": "http://www.cffex.com.cn/sj/hqsj/rtj/202612/29/index.xml",
+      "source_sha256": "f309e38effd863bcab911bd697dcaba368b3e59385f3e762b18a8c371411145b",
+      "fetched_at": "2026-12-30T02:17:39+08:00"
+    },
+    {
+      "symbol": "IM2706",
+      "close": 5663.8,
+      "volume": 32367.0,
+      "oi": 123154.0,
+      "settlement": 5638.2,
+      "source_url": "http://www.cffex.com.cn/sj/hqsj/rtj/202612/29/index.xml",
+      "source_sha256": "f309e38effd863bcab911bd697dcaba368b3e59385f3e762b18a8c371411145b",
+      "fetched_at": "2026-12-30T02:17:39+08:00"
+    }
+  ],
+  "schema": 1
+}
