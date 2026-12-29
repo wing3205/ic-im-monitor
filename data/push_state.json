@@ -485,8 +485,8 @@
     "message_sha256": "c084ebd00cc4de88e3d9d1121b1db47c8c265085c12281d496cd849d3534e92b"
   },
   "email:2026-12-29": {
-    "status": "reserved",
-    "owner": "52583727111:1",
-    "at": "2026-12-30T02:18:41+08:00"
+    "status": "submitted",
+    "at": "2026-12-30T02:18:47+08:00",
+    "message_sha256": "c084ebd00cc4de88e3d9d1121b1db47c8c265085c12281d496cd849d3534e92b"
   }
 }
