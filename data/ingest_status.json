@@ -1,8 +1,7 @@
 {
-  "requested_date": "2026-12-31",
-  "start": "2026-12-17",
+  "requested_date": "2027-01-01",
+  "start": "2026-12-18",
   "successful": [
-    "2026-12-17",
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
@@ -14,6 +13,13 @@
     "2026-12-30",
     "2026-12-31"
   ],
-  "failures": [],
-  "calendar_unknown_years": []
+  "failures": [
+    {
+      "date": "2027-01-01",
+      "error": "拒绝解析包含外部实体声明的 XML"
+    }
+  ],
+  "calendar_unknown_years": [
+    2027
+  ]
 }
