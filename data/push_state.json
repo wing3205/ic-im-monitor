@@ -515,8 +515,8 @@
     "message_sha256": "cc0bd6e599979463e5d26b106a4c4f7373f573471ebe02c74741e5f374bbb8bd"
   },
   "email:error:2027-01-02": {
-    "status": "reserved",
-    "owner": "53180667011:1",
-    "at": "2027-01-02T02:30:19+08:00"
+    "status": "submitted",
+    "at": "2027-01-02T02:30:23+08:00",
+    "message_sha256": "cc0bd6e599979463e5d26b106a4c4f7373f573471ebe02c74741e5f374bbb8bd"
   }
 }
